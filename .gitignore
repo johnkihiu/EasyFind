@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP / web
+vendor/
+composer.lock
+*.log
+
+# Uploaded content
+uploads/*
+!uploads/.gitkeep
